@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "360500356198",
+    "project_id": "inspolook-97f9f",
+    "storage_bucket": "inspolook-97f9f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:360500356198:android:14d2ccb5ec957385abf9a7",
+        "android_client_info": {
+          "package_name": "com.example.inspolook"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwQoqQ14NzUuujihkmh1_rwYzFQcbvO5g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
